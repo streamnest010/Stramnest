@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stramnest — Creative Designer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">Stramnest</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Creative Designer &amp; Visual Storyteller</p>
+      <h1 class="hero__title">Crafting Designs<br/>That <span class="highlight">Inspire</span></h1>
+      <p class="hero__subtitle">I transform ideas into stunning visual experiences — branding, UI/UX, and digital design that leaves a lasting impression.</p>
+      <div class="hero__cta">
+        <a href="#portfolio" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero__image">
+      <div class="hero__card hero__card--1">
+        <div class="card-dot"></div>
+        <span>Brand Identity</span>
+      </div>
+      <div class="hero__card hero__card--2">
+        <div class="card-dot card-dot--green"></div>
+        <span>UI / UX Design</span>
+      </div>
+      <div class="hero__card hero__card--3">
+        <div class="card-dot card-dot--yellow"></div>
+        <span>Visual Art</span>
+      </div>
+      <div class="hero__avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="30" r="18" fill="#c9b8ff"/>
+            <ellipse cx="40" cy="68" rx="28" ry="16" fill="#c9b8ff"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual">
+          <div class="about__shape"></div>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num" data-target="120">0</span><span class="stat__plus">+</span>
+              <p>Projects Done</p>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-target="85">0</span><span class="stat__plus">+</span>
+              <p>Happy Clients</p>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-target="8">0</span><span class="stat__plus"></span>
+              <p>Years Exp.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="section__eyebrow">About Me</p>
+          <h2 class="section__title">Passionate about design &amp; detail</h2>
+          <p class="about__para">I'm a multidisciplinary designer with over 8 years of experience crafting meaningful visual identities, digital products, and creative campaigns. I believe great design isn't just beautiful — it solves problems and tells a story.</p>
+          <p class="about__para">From concept to pixel-perfect execution, I bring a thoughtful approach to every project. Let's create something remarkable together.</p>
+          <div class="about__skills">
+            <span class="skill-tag">Branding</span>
+            <span class="skill-tag">UI / UX</span>
+            <span class="skill-tag">Typography</span>
+            <span class="skill-tag">Motion</span>
+            <span class="skill-tag">Illustration</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Adobe Suite</span>
+          </div>
+          <a href="#contact" class="btn btn--primary">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">What I Offer</p>
+        <h2 class="section__title">Services Built Around Your Vision</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2.5"/><path d="M16 24c0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Logo design, color systems, and visual language that makes your brand instantly recognizable and memorable.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+        <div class="service-card service-card--accent">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M6 18h36" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/><circle cx="18" cy="14" r="1.5" fill="currentColor"/></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>User-centric interfaces and seamless digital experiences that delight users and drive business results.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 40L20 16l8 16 6-10 6 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Motion & Animation</h3>
+          <p>Engaging animations and micro-interactions that bring your brand to life and captivate your audience.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="8" rx="1" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Web Design</h3>
+          <p>Beautiful, responsive web designs that balance aesthetics with performance and user experience.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M16 18h16M16 24h12M16 30h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Print & Editorial</h3>
+          <p>Magazines, packaging, and print collateral designed with precision and creative flair.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2.5"/><path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Creative Direction</h3>
+          <p>Strategic visual leadership for campaigns, photoshoots, and brand storytelling projects.</p>
+          <a href="#contact" class="service-card__link">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Selected Work</p>
+        <h2 class="section__title">Projects I'm Proud Of</h2>
+      </div>
+      <div class="portfolio__filter">
+        <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="ui">UI / UX</button>
+        <button class="filter-btn" data-filter="print">Print</button>
+      </div>
+      <div class="portfolio__grid">
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-item__img portfolio-item__img--1">
+            <div class="portfolio-item__overlay">
+              <h3>Lumina Brand</h3>
+              <p>Branding · Identity</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item portfolio-item--tall" data-category="ui">
+          <div class="portfolio-item__img portfolio-item__img--2">
+            <div class="portfolio-item__overlay">
+              <h3>Bloom App</h3>
+              <p>UI · UX Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="print">
+          <div class="portfolio-item__img portfolio-item__img--3">
+            <div class="portfolio-item__overlay">
+              <h3>Vogue Editorial</h3>
+              <p>Print · Editorial</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-item__img portfolio-item__img--4">
+            <div class="portfolio-item__overlay">
+              <h3>Nova Identity</h3>
+              <p>Branding · Logo</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item portfolio-item--wide" data-category="ui">
+          <div class="portfolio-item__img portfolio-item__img--5">
+            <div class="portfolio-item__overlay">
+              <h3>Pulse Dashboard</h3>
+              <p>UI · Web Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="print">
+          <div class="portfolio-item__img portfolio-item__img--6">
+            <div class="portfolio-item__overlay">
+              <h3>Craft Packaging</h3>
+              <p>Print · Packaging</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Kind Words</p>
+        <h2 class="section__title">What Clients Say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Working with Stramnest was a game-changer. The brand identity they created perfectly captured our vision and helped us stand out in a crowded market."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar author-avatar--1"></div>
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span>CEO, Lumina Co.</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Exceptional creativity and professionalism. The UI/UX work delivered was beyond our expectations — user engagement increased by 40% after the redesign."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar author-avatar--2"></div>
+            <div>
+              <strong>James Okoro</strong>
+              <span>Product Lead, Bloom App</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"A true design partner. They understood our brand language from day one and delivered stunning print materials that wowed our entire audience."</p>
+          <div class="testimonial-card__author">
+            <div class="author-avatar author-avatar--3"></div>
+            <div>
+              <strong>Elena Rossi</strong>
+              <span>Creative Director, Nova</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p class="section__eyebrow">Get In Touch</p>
+          <h2 class="section__title">Let's Create Something Great</h2>
+          <p class="contact__para">Have a project in mind? I'd love to hear about it. Send me a message and let's start a conversation about how we can work together.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <div class="contact__icon">✉</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@stramnest.com">hello@stramnest.com</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__icon">📍</div>
+              <div>
+                <strong>Location</strong>
+                <span>Available Worldwide · Remote</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__icon">🕐</div>
+              <div>
+                <strong>Response Time</strong>
+                <span>Within 24 hours</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact__socials">
+            <a href="#" class="social-link">Behance</a>
+            <a href="#" class="social-link">Dribbble</a>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Instagram</a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option>Brand Identity</option>
+              <option>UI / UX Design</option>
+              <option>Web Design</option>
+              <option>Motion & Animation</option>
+              <option>Print & Editorial</option>
+              <option>Creative Direction</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+          <p class="form__success" id="formSuccess">✓ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__logo">Stramnest</div>
+        <p class="footer__tagline">Designing the future, one pixel at a time.</p>
+        <nav class="footer__nav">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer__copy">© 2026 Stramnest. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
